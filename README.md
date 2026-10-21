@@ -1,27 +1,37 @@
-# Olá! Sou Sarah Muniz 👋
+# Sarah Muniz 🛡️
 
-## Estudante de Ciência da Computação | Foco em Engenharia de Dados & IA
+**Estudante de Ciência da Computação | Cybersecurity • SOC N1 (Blue Team) • Cloud Security**
 
-### 🌟 Sobre Mim
-Tenho 20 anos, moro em Pernambuco e sou estudante de Ciência da Computação na Universidade Estácio (com previsão de formatura para Dez/2030). Sou apaixonada por tecnologia e estruturação de dados. Atualmente, dedico meus estudos à Ciência de Dados e busco minha primeira oportunidade profissional para atuar e me especializar nas áreas de **Engenharia de Dados e Inteligência Artificial**.
+Bem-vindo(a) ao meu GitHub! Aqui documento meus projetos práticos, scripts de automação e laboratórios voltados para **Segurança da Informação, Monitoramento (SecOps) e Defesa Cibernética**.
 
-### 🚀 Tecnologias e Ferramentas
-- **Linguagens e Bancos de Dados:**
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-- **Ferramentas e Versionamento:**
-  ![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white)
-  ![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078d7?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+---
 
-### 🌱 O que estou aprendendo e desenvolvendo
-- **Ciência e Engenharia de Dados:** Fundamentos de manipulação de bases de dados, estruturação e análise exploratória.
-- **Inteligência Artificial:** Estudo e desenvolvimento de agentes de IA.
-- **Linguagens:** Aprofundamento contínuo em Python e modelagem relacional com SQL.
+### 🛠️ Caixa de Ferramentas & Estudos
 
-### 📫 Como me encontrar
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarah-layane-muniz)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarah.layane2006@gmail.com)
+- **SecOps & Blue Team:** Fundamentos de SIEM, Análise de Logs, Triagem de Alertas, Resposta a Incidentes (Playbooks), Análise de Vulnerabilidades e Framework NIST.
+- **Linguagens & Automação:** Python (Scripts para parsing de logs e automação), SQL, Shell/Bash.
+- **Infraestrutura & Cloud:** AWS (Cloud Practitioner), Linux, Windows e Fundamentos de Redes.
 
-### 💬 Vamos conversar!
-Estou ativamente em busca de desafios, estágios e oportunidades na área de Dados e IA. Sinta-se à vontade para entrar em contato para trocarmos conhecimentos ou falarmos sobre tecnologia e carreira!
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
+
+---
+
+### 📂 Projetos & Labs de Segurança em Destaque
+
+---
+
+### 🏆 Certificações & Badges em Destaque
+- **Foundations of Cybersecurity** — *Coursera*
+- **AWS Cloud Quest: Cloud Practitioner** — *Amazon Web Services (AWS)*
+
+---
+
+### 📫 Contato
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](SEU_LINK_DO_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
