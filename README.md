@@ -1,37 +1,49 @@
-# Sarah Muniz 🛡️
+# Sarah Muniz 💻
 
-**Estudante de Ciência da Computação | Cybersecurity • SOC N1 (Blue Team) • Cloud Security**
-
-Bem-vindo(a) ao meu GitHub! Aqui documento meus projetos práticos, scripts de automação e laboratórios voltados para **Segurança da Informação, Monitoramento (SecOps) e Defesa Cibernética**.
-
----
-
-### 🛠️ Caixa de Ferramentas & Estudos
-
-- **SecOps & Blue Team:** Fundamentos de SIEM, Análise de Logs, Triagem de Alertas, Resposta a Incidentes (Playbooks), Análise de Vulnerabilidades e Framework NIST.
-- **Linguagens & Automação:** Python (Scripts para parsing de logs e automação), SQL, Shell/Bash.
-- **Infraestrutura & Cloud:** AWS (Cloud Practitioner), Linux, Windows e Fundamentos de Redes.
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=f75c7e&center=true&vCenter=true&width=435&lines=Suporte+T%C3%A9cnico+N1+J%C3%BAnior;Troubleshooting;Hardware+e+Sistemas+Operacionais" alt="Typing SVG" />
+  </a>
 </p>
 
----
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Salyzinha" alt="Contador de visitas" />
+</p>
 
-### 📂 Projetos & Labs de Segurança em Destaque
-
----
-
-### 🏆 Certificações & Badges em Destaque
-- **Foundations of Cybersecurity** — *Coursera*
-- **AWS Cloud Quest: Cloud Practitioner** — *Amazon Web Services (AWS)*
+👋 Oi! Sou estudante de Ciência da Computação na Estácio. Aqui documento o que aprendo sobre **Suporte Técnico N1** — troubleshooting, hardware e sistemas operacionais.
 
 ---
 
-### 📫 Contato
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](SEU_LINK_DO_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
+## 🌱 Estudando agora
+
+| Curso | Status |
+| --- | --- |
+| Technical Support Fundamentals — Coursera | Em andamento |
+| Fundamentos de Segurança Cibernética — Cisco e SENAI | Próximo ciclo |
+| Fundamentos de Redes — Cisco e SENAI | Próximo ciclo |
+| Escola da Nuvem — cloud | Em andamento |
+
+## ✅ Formação concluída
+
+- Google Foundations of Cybersecurity — Coursera
+- Conscientização em segurança digital — Cisco
+- AWS Cloud Quest
+
+## 🧰 Ferramentas
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+`systeminfo` · `winget` · `ipconfig` · `ping` · `sfc /scannow` · VirtualBox
+
+Segurança e redes entram como complemento ao suporte — o foco aqui é atendimento, troubleshooting e hardware/sistemas operacionais.
+
+## 📊 Estatísticas
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Salyzinha&theme=radical&hide_border=true)](https://git.io/streak-stats)
+
+## 📫 Contato
+
+✉️ sarah.layane2006@gmail.com
