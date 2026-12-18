@@ -21,7 +21,7 @@
 | Google IT Support — Coursera | Em andamento |
 | IT Support Specialist — Cisco Networking Academy | Em andamento |
 | Fundamentos de Segurança Cibernética — Cisco e SENAI | Em andamento |
-| Escola da Nuvem — Computação em Nuvem | Em andamento |
+| Computação em Nuvem — Escola da Nuvem | Em andamento |
 
 ## ✅ Formação concluída
 
