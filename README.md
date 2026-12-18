@@ -18,13 +18,14 @@
 
 | Curso | Status |
 | --- | --- |
-| Technical Support Fundamentals — Coursera | Em andamento |
-| Fundamentos de Segurança Cibernética — Cisco e SENAI | Próximo ciclo |
-| Fundamentos de Redes — Cisco e SENAI | Próximo ciclo |
-| Escola da Nuvem — cloud | Em andamento |
+| Google IT Support — Coursera | Em andamento |
+| IT Support Specialist — Cisco Networking Academy | Em andamento |
+| Fundamentos de Segurança Cibernética — Cisco e SENAI | Em andamento |
+| Escola da Nuvem — Computação em Nuvem | Em andamento |
 
 ## ✅ Formação concluída
 
+- Trilha do Técnico em Redes (Fundamentos de Redes) — Cisco e SENAI
 - Google Foundations of Cybersecurity — Coursera
 - Conscientização em segurança digital — Cisco
 - AWS Cloud Quest
