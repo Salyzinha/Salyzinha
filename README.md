@@ -39,7 +39,6 @@
 
 `systeminfo` · `winget` · `ipconfig` · `ping` · `sfc /scannow` · VirtualBox
 
-Segurança e redes entram como complemento ao suporte — o foco aqui é atendimento, troubleshooting e hardware/sistemas operacionais.
 
 ## 📊 Estatísticas
 
